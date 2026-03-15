@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  padding: 25px;
+  background: #ffd6ec;
+  border-bottom: 2px solid #ff9acb;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.nav a:link {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.nav a:visited {
+  color: #666;
+}
+
+.nav a:hover {
+  color: #ff8ac4;
+}
+
+.nav a:active {
+  color: #7fbfff;
+}
+
+.nav a:focus-visible {
+  outline: 2px solid #ff9acb;
+}
+
+.container {
+  flex: 1;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.box {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 2px solid #a8d8ff
+}
+
+.profile-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.profile-text {
+  flex: 1;
+}
+
+.profile-photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ff9acb;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  border: 1px solid #eee;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #cdeaff;
+  /* blue header */
+  font-weight: 600;
+}
+
+.contact-box {
+  background: white;
+  border-radius: 10px;
+  padding: 35px;
+  margin-bottom: 25px;
+  border: 2px solid #a8d8ff;
+
+  min-height: 350px;
+  min-width: 700px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input,
+textarea {
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+button {
+  background: #ffd6ec;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #cdeaff;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #ffd6ec;
+  border-top: 2px solid #ff9acb;
+  color: #555;
+  font-size: 14px;
+}
